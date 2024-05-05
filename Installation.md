@@ -1,3 +1,3 @@
 <p align="center" >
-  <img src="https://www.flickr.com/photos/200688425@N08/53700337410/in/dateposted-public" float=left>
+  <img src="https://live.staticflickr.com/65535/53700337410_936f61a869.jpg" float=left>
 </p>
