@@ -11,7 +11,7 @@ Windows 7 does not enforce TLS 1.2 by default, which can lead to security issues
   - Go to Advanced settings.
   - Check "Use TLS 1.1" and "Use TLS 1.2".
    
-  ![Internet Options](https://live.staticflickr.com/65535/53700337410_936f61a869.jpg)
+<img src="https://live.staticflickr.com/65535/53700337410_936f61a869.jpg" style="float: left; margin-right: 10px;">
    
   > [!IMPORTANT]
   > If Internet Explorer is not updated, these Registry values won't take effect. Also, ensure update "KB3140245" is installed.  
