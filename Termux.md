@@ -53,16 +53,7 @@ Install the python requirements
 ```
 pip install -r requirements.txt
 ```
-If pycryptodome fails to build then run this
-```
-_file="$(find $PREFIX/lib/python3.11 -name "_sysconfigdata*.py")"
-rm -rf $PREFIX/lib/python3.11/__pycache__
-cp $_file "$_file".backup
-sed -i 's|-fno-openmp-implicit-rpath||g' "$_file"
-```
-```
-pip install pycryptodome
-```
+
 # Usage
 ```python3 run.py```
 # Issues
