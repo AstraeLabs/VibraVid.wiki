@@ -52,7 +52,6 @@ cd StreamingCommunity_api
 Install the python requirements
 ```
 pip install -r requirements.txt
-pip install python-qbittorrent qbittorrent
 ```
 
 # Usage
