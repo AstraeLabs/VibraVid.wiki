@@ -43,7 +43,7 @@ Download the repository (Here we use git but you are free to just download the z
 pkg install git -y
 ```
 ```
-git clone https://github.com/Ghost6446/StreamingCommunity_api
+git clone https://github.com/Lovi-0/StreamingCommunity
 ```
 Go to the StreamingCommunity_api folder
 ```
@@ -55,7 +55,17 @@ pip install -r requirements.txt
 ```
 
 # Usage
-```python3 run.py```
+```python3 test_run.py```
+
 # Issues
+
 Common Issues
 * If pkg update fails try to change your repo location
+
+`tqdm` related issues
+* If you experience issues where all segments fail during the operation, open the `config.json` file and set `tqdm_use_large_bar` to `false`. This can help resolve problems with loading large progress bars:
+
+```json
+{
+  "tqdm_use_large_bar": false
+}
